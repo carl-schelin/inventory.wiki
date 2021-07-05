@@ -1,1 +1,1 @@
-Welcome to the inventory wiki!
+* [[Coding Standards - Dialog Boxes]]

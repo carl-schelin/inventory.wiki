@@ -125,7 +125,8 @@ Make sure you change the button text and mysql script that's being called.
 
 The dialog boxes go at the bottom of the editor framework just above the footer code.
 
-<pre><div id="dialogCreate" title="Add Network">
+<pre>
+<div id="dialogCreate" title="Add Network">
 
 <form name="createDialog">
 
@@ -147,7 +148,8 @@ The dialog boxes go at the bottom of the editor framework just above the footer 
 
 And the update dialog box. The main difference here is the addition of the form which is used by the fill script to populate the dialog box, and the addition of the id value which is populated by the fill script and then is passed to the mysql script for processing.
 
-<pre><div id="dialogUpdate" title="Edit Network">
+<pre>
+<div id="dialogUpdate" title="Edit Network">
 
 <form name="updateDialog">
 

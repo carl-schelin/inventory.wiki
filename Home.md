@@ -1,3 +1,3 @@
 * [[Coding Standards - Dialog Boxes]]
 * [[Coding Standards - User Interface]]
-* [[Coding Standards - MySQL Editing]]
+* [[Coding Standards - Calling MySQL]]

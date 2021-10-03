@@ -24,22 +24,3 @@ $linkstart = "<a href=\"#\" onclick=\"show_file('network.fill.php?id=" . $a_netw
 
 In order to have the dialog box display where the user currently has the page positioned, after the open dialog function, return false.
 
-===Help Screens===
-
-
-
-<pre>
-# if help has not been seen yet,
-  if (show_Help($db, $Sitepath . "/" . $package)) {
-    $display = "display: block";
-  } else {
-    $display = "display: none";
-  }
-</pre>
-
-And
-
-<pre>
-<div id="type-help" style="<?php print $display; ?>">
-</pre>
-

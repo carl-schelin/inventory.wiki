@@ -6,8 +6,6 @@ This article provides direction on the creation of a set of scripts used to edit
 
 There are generally 4 php scripts used to create an editor with the potential of a 5th for any function that needs to toggle or edit in place information.
 
-1. [[Main Editing Page]]
-
 1. [[Main Editing Page]] - This script is the framework and is what is displayed to the user.
 1. [[Delete Page]] - This script received the id of the item and deletes it.
 1. [[Form Fill Page]] - This script fills in the Update Dialog box with information from the selected item.

@@ -14,6 +14,8 @@ Strings are using the internal function, mysqli_real_escape_string() to properly
 
 Otherwise radio buttons and selection indices use the **selected** option to set the proper listing.
 
+The main thing to note is the updateDialog form is what's filled in.
+
 ```php
       $q_string  = "select st_state,st_acronym,st_country ";
       $q_string .= "from states ";
